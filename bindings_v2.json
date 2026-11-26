@@ -1,0 +1,25 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Send SMTP Email",
+      "activityId": "SendMail_3",
+      "resource": "Connection",
+      "key": "43152e0b-693b-45cd-9784-43d57bb09751",
+      "id": "Connection43152e0b-693b-45cd-9784-43d57bb0975143152e0b-693b-45cd-9784-43d57bb09751False",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "43152e0b-693b-45cd-9784-43d57bb09751",
+          "isExpression": false,
+          "displayName": "연결",
+          "description": "사용할 연결입니다"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "UseConnectionService": "True",
+        "Connector": "uipath-mail-mail"
+      }
+    }
+  ]
+}

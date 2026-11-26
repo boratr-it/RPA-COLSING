@@ -1,0 +1,14 @@
+﻿{
+  "Name": "예(&Y)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "NP5zzEJhlkmzalvSLL_C8A",
+  "Reference": "lpYaik0uEUO09nbSFTgKbg/NP5zzEJhlkmzalvSLL_C8A",
+  "ParentRef": "lpYaik0uEUO09nbSFTgKbg/nVQhxzQ45E6eID5rQmY3RQ",
+  "Created": "2026-11-04T01:04:21.9630847Z",
+  "Updated": "2026-11-04T01:04:21.9630847Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.5.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

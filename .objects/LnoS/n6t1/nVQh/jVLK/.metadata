@@ -1,0 +1,13 @@
+﻿{
+  "Name": "다른 이름으로 저장 확인",
+  "Type": "Element",
+  "Id": "jVLKP9T0dEKoXfO24yq7Cg",
+  "Reference": "lpYaik0uEUO09nbSFTgKbg/jVLKP9T0dEKoXfO24yq7Cg",
+  "ParentRef": "lpYaik0uEUO09nbSFTgKbg/nVQhxzQ45E6eID5rQmY3RQ",
+  "Created": "2026-11-04T01:03:53.878139Z",
+  "Updated": "2026-11-04T01:03:53.878139Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.5.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
