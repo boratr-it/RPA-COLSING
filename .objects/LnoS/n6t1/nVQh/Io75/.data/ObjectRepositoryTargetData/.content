@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="A2KJb4KgvEa7y2ftfBBPNQ" Reference="lpYaik0uEUO09nbSFTgKbg/Io75GC_moUa50YjpmUMR-A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="datalab.boratr.co.kr/salesBw.asp" DesignTimeRectangle="421, 444, 72, 26" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='사업자번호' class='bw-chip' parentid='bwShell' tag='BUTTON' /&gt;" Guid="48671f85-2a0d-476e-8e2d-598b1c9cdaa5" ScopeSelectorArgument="&lt;html app='chrome.exe' title='출하리스트 조회 | Bora DataLab' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e14fdbac9122cfa8cd77a4d1d28e8a25.jpg" xmlns="">0pIZuCoUbwEaOafdw3FoiWA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

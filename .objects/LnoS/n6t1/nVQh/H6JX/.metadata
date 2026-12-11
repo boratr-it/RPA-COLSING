@@ -1,0 +1,14 @@
+﻿{
+  "Name": "거래처",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "H6JXeNCQr0qQQNjmhQLRBg",
+  "Reference": "lpYaik0uEUO09nbSFTgKbg/H6JXeNCQr0qQQNjmhQLRBg",
+  "ParentRef": "lpYaik0uEUO09nbSFTgKbg/nVQhxzQ45E6eID5rQmY3RQ",
+  "Created": "2026-12-08T02:38:55.6112986Z",
+  "Updated": "2026-12-08T02:38:55.6112986Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.5.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

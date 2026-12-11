@@ -1,0 +1,14 @@
+﻿{
+  "Name": "과세면세",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "Io75GC_moUa50YjpmUMR-A",
+  "Reference": "lpYaik0uEUO09nbSFTgKbg/Io75GC_moUa50YjpmUMR-A",
+  "ParentRef": "lpYaik0uEUO09nbSFTgKbg/nVQhxzQ45E6eID5rQmY3RQ",
+  "Created": "2026-12-08T02:21:24.1074162Z",
+  "Updated": "2026-12-08T02:21:24.1074162Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.5.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

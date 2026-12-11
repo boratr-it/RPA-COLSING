@@ -3,13 +3,13 @@
   "resources": [
     {
       "activityDisplayName": "Send SMTP Email",
-      "activityId": "SendMail_3",
+      "activityId": "SendMail_7",
       "resource": "Connection",
-      "key": "43152e0b-693b-45cd-9784-43d57bb09751",
-      "id": "Connection43152e0b-693b-45cd-9784-43d57bb0975143152e0b-693b-45cd-9784-43d57bb09751False",
+      "key": "7a05dddc-7d4e-47df-9f22-7c1b57925425",
+      "id": "Connection7a05dddc-7d4e-47df-9f22-7c1b579254257a05dddc-7d4e-47df-9f22-7c1b57925425False",
       "value": {
         "ConnectionId": {
-          "defaultValue": "43152e0b-693b-45cd-9784-43d57bb09751",
+          "defaultValue": "7a05dddc-7d4e-47df-9f22-7c1b57925425",
           "isExpression": false,
           "displayName": "연결",
           "description": "사용할 연결입니다"
